@@ -1,3 +1,4 @@
+import {Reel} from "./Reel";
 import { Composition, Folder } from "remotion";
 import { HelloWorld } from "./HelloWorld";
 import { Logo } from "./HelloWorld/Logo";
@@ -51,6 +52,7 @@ export const RemotionRoot: React.FC = () => {
         }}
       />
 
-    </>
+    <Composition id="Reel" component={Reel} durationInFrames={1950} fps={30} width={1080} height={1920} />
+</>
   );
 };
