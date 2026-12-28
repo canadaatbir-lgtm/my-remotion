@@ -52,7 +52,7 @@ export const RemotionRoot: React.FC = () => {
         }}
       />
 
-    <Composition id="Reel" component={Reel} durationInFrames={1950} fps={30} width={1080} height={1920} />
+    <Composition id="Reel" component={Reel} durationInFrames={2880} fps={60} width={1080} height={1920} />
 </>
   );
 };
