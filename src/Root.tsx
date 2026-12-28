@@ -13,7 +13,7 @@ export const RemotionRoot: React.FC = () => {
         <Composition
           id="Logo"
           component={Logo}
-          durationInFrames={3900}
+          durationInFrames={3120}
           fps={60}
           width={1920}
           height={1080}
@@ -25,7 +25,7 @@ export const RemotionRoot: React.FC = () => {
         <Composition
           id="Title"
           component={Title}
-          durationInFrames={3900}
+          durationInFrames={3120}
           fps={60}
           width={1920}
           height={1080}
@@ -40,7 +40,7 @@ export const RemotionRoot: React.FC = () => {
         // bunx remotion render HelloWorld
         id="HelloWorld"
         component={HelloWorld}
-        durationInFrames={3900}
+        durationInFrames={3120}
         fps={60}
         width={1920}
         height={1080}
@@ -52,7 +52,7 @@ export const RemotionRoot: React.FC = () => {
         }}
       />
 
-    <Composition id="Reel" component={Reel} durationInFrames={3900} fps={60} width={1080} height={1920} />
+    <Composition id="Reel" component={Reel} durationInFrames={3120} fps={60} width={1080} height={1920} />
 </>
   );
 };
